@@ -34,6 +34,7 @@ print_leaderboard() {
     local row_num=0
     awk -F',' -v game="$game_name" '
     NR > 1 {
+        sub(/\r$/, "")
         if ($1 == game && $5 != "Yes") {
             winner = $3
             loser  = $4

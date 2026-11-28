@@ -120,8 +120,11 @@ def Plotting():
     for at in autotexts:
         at.set_fontsize(9)
 
-        mgr = plt.get_current_fig_manager()
-        mgr.window.wm_geometry("+100+50")
+        try:
+            mgr = plt.get_current_fig_manager()
+            mgr.window.wm_geometry("+100+50")
+        except AttributeError:
+            pass  # backend has no Tk window (e.g. Agg); skip positioning
 
     plt.show(block=False)
     plt.pause(0.5)

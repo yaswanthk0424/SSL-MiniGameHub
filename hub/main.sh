@@ -17,10 +17,10 @@ if [ ! -d "$VENV_DIR" ]; then
 fi
 Start(){
     while (( Player_count < 2 ));do
-        read -p $'\e[33mDo you want to Register or Login: \e[0m' Login_Register
-        if [[ $Login_Register == "Login" ]];then
+        read -p $'\e[33mDo you want to Register or Login (R/L): \e[0m' Login_Register
+        if [[ $Login_Register == "Login" || $Login_Register == [Ll] ]];then
             Login
-        elif [[ $Login_Register == "Register" ]];then
+        elif [[ $Login_Register == "Register" || $Login_Register == [Rr] ]];then
             Register
         else
             echo -e "\e[31mError: Invalid Choice.\e[0m"

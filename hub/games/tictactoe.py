@@ -205,13 +205,16 @@ if __name__ == "__main__":
                     # Only accept button clicks if the 2-second wait is over
                     if pygame.time.get_ticks() - win_time > 2000:
                         if wins_btn and wins_btn.collidepoint(event.pos):
-                            code = game.Leaderboard_Display("wins")
+                            pygame.quit()
+                            code = game.Leaderboard_Display("Wins")
                             sys.exit(code)
                         elif win_pct_btn and win_pct_btn.collidepoint(event.pos):
-                            code = game.Leaderboard_Display("win_pct")
+                            pygame.quit()
+                            code = game.Leaderboard_Display("Win_pct")
                             sys.exit(code)
                         elif worlRatio_btn and worlRatio_btn.collidepoint(event.pos):
-                            code = game.Leaderboard_Display("worlRatio")
+                            pygame.quit()
+                            code = game.Leaderboard_Display("WL_Ratio")
                             sys.exit(code)
         game.Draw_Board(screen)
         if game_over:

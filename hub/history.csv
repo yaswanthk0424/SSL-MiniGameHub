@@ -1,1 +1,7 @@
 Game,Date,Winner,Loser,Draw
+TicTacToe,28-11-2026,Praneeth,Yaswanth,NoTicTacToe,28-11-2026,Yaswanth,Praneeth,No
+TicTacToe,28-11-2026,Praneeth,Yaswanth,No
+TicTacToe,28-11-2026,Yaswanth,Praneeth,No
+TicTacToe,28-11-2026,Y,p,No
+Connect4,28-11-2026,Y,P,No
+Othello,28-11-2026,Y,P,No
